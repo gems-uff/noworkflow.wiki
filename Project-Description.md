@@ -30,4 +30,5 @@ The NoWorkflow project aims at allowing scientists to benefit from provenance da
 * We could transparently intercept the file read/write calls to check if the file is available in the versioned store.But how to map file name with different hashes created for each file version?
 * Differently from String Links, we should not be in a SWfMS and we should not require the specification of which files are stored or not by the user. Maybe in a first implementation we could define a special file type and make users use them every time they need to capture all versions of that file. 
 * Is it possible to add some decision via AOP to choose weather to run again or reuse cached results? Probably yes: [http://stackoverflow.com/questions/1371104/advise-in-aspectj-to-change-control-flow](http://stackoverflow.com/questions/1371104/advise-in-aspectj-to-change-control-flow)
+* How to handle exceptions? 
   
