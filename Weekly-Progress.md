@@ -1,5 +1,3 @@
-# Weekly Progress of the No Workflow Project
-
 ## Week 1
 
 * Scope definition: provenance capture of pipelines that do not use workflow systems; memory cache; persistent cache; application in a map-reduce scenario 
