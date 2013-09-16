@@ -4,3 +4,10 @@
 * Target Programming Language: Python
 * Initial related work selection: Sumatra, Python Library, Strong Links 
 * Target of publications: Software Engineering Conference (general idea for SE); eScience Conference (general idea for eScience); Database conference (map-reduce application)
+
+## Week 2
+
+* Learn Python
+* Resolution of some bioinformatics problems in [Rosalind](http://rosalind.info/problems/list-view/)
+* Weather Example running on VisTrails with PersistentFiles
+* Translation of the Weather Example to Python 
