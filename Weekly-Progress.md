@@ -11,3 +11,9 @@
 * Resolution of some bioinformatics problems in [Rosalind](http://rosalind.info/problems/list-view/)
 * Weather Example running on VisTrails with PersistentFiles
 * Translation of the Weather Example to Python 
+
+## Week 3
+
+* Update on the related work: VCR
+* Implementation of several disconnected parts of the system, to test and analyze possibilities
+* First draft of the paper that describes the approach
