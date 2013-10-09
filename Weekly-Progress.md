@@ -17,3 +17,9 @@
 * Update on the related work: VCR
 * Implementation of several disconnected parts of the system, to test and analyze possibilities
 * First draft of the paper that describes the approach
+
+## Week 4
+
+* Implementation of prospective provenance capture
+* Installation and use of Sumatra
+* Updates on the paper
