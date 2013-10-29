@@ -23,3 +23,13 @@
 * Implementation of prospective provenance capture
 * Installation and use of Sumatra
 * Updates on the paper
+
+## Week 5
+
+* Implementation of the SQL Lite database
+* Related Work
+
+## Week 6
+
+* Study of IncPy and Active Papers
+* Integration of the implementation with the SQL Lite database 
