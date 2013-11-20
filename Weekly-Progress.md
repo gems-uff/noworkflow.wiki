@@ -36,10 +36,14 @@
 
 ## Week 7
 
-* Study of D3 for visualization purposes
-* Start planning the theoretical paper
+* Study of alternatives for visualization purposes
 
 ## Week 8
+
+* Start planning the theoretical paper
+* Study of D3 for visualization purposes
+
+## Week 9
 
 * Code refactor to export data to JSON and Prolog (or Datalog)
 * Write theoretical paper
