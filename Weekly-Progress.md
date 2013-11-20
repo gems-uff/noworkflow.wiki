@@ -33,3 +33,13 @@
 
 * Study of IncPy and Active Papers
 * Integration of the implementation with the SQL Lite database 
+
+## Week 7
+
+* Study of D3 for visualization purposes
+* Start planning the theoretical paper
+
+## Week 8
+
+* Code refactor to export data to JSON and Prolog (or Datalog)
+* Write theoretical paper
