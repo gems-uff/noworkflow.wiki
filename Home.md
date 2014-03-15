@@ -34,12 +34,15 @@ This is installs noWorkflow on your system.
 ## Basic Usage
 
 noWorkflow is transparent in the sense that it requires neither changes to the script, nor any laborious configuration. Run 
-    now --help
+```bash
+now --help
+```
 to learn the usage options.
 
 To run noWorkflow with a script called *simulation.py* with input data *data1.dat* and *data2.dat*, you should run  
-    now run -v simulation.py data1.dat data2.dat
-
+```bash
+now run -v simulation.py data1.dat data2.dat
+```
 The *-v* option turns the verbose mode on, so that noWorkflow gives you feedback on the steps taken by the tool. The output, in this case, is similar to what follows.
 
 ```bash
@@ -57,13 +60,17 @@ $ now run -v simulation.py data1.dat data2.dat
 [now] the execution of trial 1 finished successfully
 ```
 Each new run produces a different trial that will be stored with a sequential identification number in the relational database.
-Verifying the module dependencies is a time consuming step, and scientists can bypass this step by using the \texttt{-b} flag
-if they know that no library or source code has changed. The current trial then inherits the module dependencies of the previous one. 
-%
-To list all trials, we just need to run \texttt{now list}. Assuming we run the experiment again and then run \texttt{now list}, the output would be as follows.
 
-\begin{footnotesize}
-\begin{Verbatim}
+Verifying the module dependencies is a time consuming step, and scientists can bypass this step by using the *-b* flag if they know that no library or source code has changed. The current trial then inherits the module dependencies of the previous one. 
+
+To list all trials, just run 
+
+```bash
+now list
+```
+Assuming we run the experiment again and then run \texttt{now list}, the output would be as follows.
+
+```bash
 $ now list
 [now] trials available in the provenance store:
   Trial 1: simulation.py data1.dat data2.dat
@@ -72,13 +79,21 @@ $ now list
   Trial 2: simulation.py data1.dat data2.dat
          with code hash aa49daae4ae8084af3602db436e895f08f14aba8
          ran from 2014-03-04 17:59:02.917920 to 2014-03-04 18:00:10.383637
-\end{Verbatim}
-\end{footnotesize}
+```
 
-To look at details of an specific trial, we use the \texttt{now show} command. This command has several options, such as \texttt{-m} to show module dependencies; \texttt{-d} to show function definitions; \texttt{-e} to show the environment context; \texttt{-a} to show function activations; and \texttt{-f} to show file accesses. Running \texttt{now show -a 1} would produce the following result. Notice that the function name is preceded by the line number where the call was activated. 
+To look at details of an specific trial, use 
+```bash
+now show
+```
+This command has several options, such as *-m* to show module dependencies; *-d* to show function definitions; *-e* to show the environment context; *-a* to show function activations; and *-f* to show file accesses. 
 
-\begin{footnotesize}
-\begin{Verbatim}
+Running 
+```bash
+now show -a 1
+```
+would show details of trial 1. Notice that the function name is preceded by the line number where the call was activated. 
+
+```bash
 $ now show -a 1 
 [now] trial information:
   Id: 1
@@ -94,10 +109,9 @@ $ now show -a 1
       Globals: wait = 2
       Return value: [['0.0', '0.6'], ['1.0', '0.0'], ['1.0', '0.0'], 
       ...
-\end{Verbatim}
-\end{footnotesize}
+```
+The remaining options of noWorkflow are *diff* and *export*. The *diff* option compares two trials, and the *export* option exports provenance data of a given trial to Prolog facts, so inference queries can be run over the database.  
 
-The remaining options of noWorkflow are \texttt{diff} and \texttt{export}. Moreover, we have also a graph visualization implemented in Java, named noWorkflowVis, which connects to noWorkflow database and allows interactive analysis. They will be explained in the next section. 
-}
+We have also a graph visualization implemented in Java, named noWorkflowVis, which connects to noWorkflow database and allows interactive analysis. 
 
 
