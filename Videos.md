@@ -2,6 +2,8 @@ Please check noWorkflow in action in the following videos:
 
 # Provenance Collection
 
+This tutorial shows how to collect provenance of Python scripts with noWorkflow. 
+
 [![Provenance Collection with noWorkflow](http://img.youtube.com/vi/lyJnbwdArJM/0.jpg)](http://www.youtube.com/watch?v=lyJnbwdArJM)
 
 Presents
