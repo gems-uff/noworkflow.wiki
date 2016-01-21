@@ -15,7 +15,7 @@ Presents
 
 # Provenance Analysis with command lines and queries
 
-*Editing. Please, look again on 2016-01-21*
+[![Provenance Collection with noWorkflow](http://img.youtube.com/vi/BsUY1O2Ea34/0.jpg)](http://www.youtube.com/watch?v=BsUY1O2Ea34)
 
 Presents
 * now list
@@ -27,7 +27,7 @@ Presents
 
 # Provenance Analysis with Jupyter Notebook
 
-*Editing. Please, look again on 2016-01-21*
+*Editing. Please, look again on 2016-01-22*
 
 Presents
 * now export -i
