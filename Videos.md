@@ -27,10 +27,19 @@ Presents
 
 # Provenance Analysis with Jupyter Notebook
 
-*Editing. Please, look again on 2016-01-22*
+[![Provenance Collection with noWorkflow](http://img.youtube.com/vi/3VFSbXpF4tE/0.jpg)](http://www.youtube.com/watch?v=3VFSbXpF4tE)
 
 Presents
 * now export -i
 * Trial, Diff and History objects
+
+
+
+# noWorkflow magics for IPython
+
+Editing. Please, look again on 2016-01-23
+
+Presents
 * IPython magics
 * Provenance from cells
+
