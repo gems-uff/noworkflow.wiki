@@ -37,7 +37,7 @@ Presents
 
 # noWorkflow magics for IPython
 
-Editing. Please, look again on 2016-01-23
+[![Provenance Collection with noWorkflow](http://img.youtube.com/vi/a-1qwH6L1_8/0.jpg)](http://www.youtube.com/watch?v=a-1qwH6L1_8)
 
 Presents
 * IPython magics
