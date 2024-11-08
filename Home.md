@@ -1,113 +1,56 @@
-The noWorkflow project aims at allowing scientists to benefit from provenance data analysis even when they don't use a workflow system. Also, the goal is to allow them to avoid using naming conventions to store files originated in previous executions. Currently, when this is not done, the result and intermediate files are overwritten by every new execution of the pipeline.
+# noWorkflow [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md) 
+Copyright (c) 2016 Universidade Federal Fluminense (UFF). 
+Copyright (c) 2016 Polytechnic Institute of New York University. 
+All rights reserved.
 
-noWorkflow was develop in Python and it currently is able to capture provenance of Python scripts using Software Engineering techniques such as abstract syntax tree (AST) analysis, reflection, and profiling, to collect provenance without the need of a version control system or any other environment. 
+![nwimg](https://github.com/gems-uff/noworkflow/blob/master/readme_images/wikipageimage.png)
+## What is noworkflow?
+ noWorkflow is a tool designed to automatically trace the provenance of a Python script without requiring changes to the original code, thereby providing users with the creation and analysis of a detailed history of how data was produced and transformed. This history ensures transparency and reliability in scientific experiments and data processes. Developed in Python, noWorkflow can capture the provenance of scripts using software engineering techniques such as abstract syntax tree (AST) analysis, reflection, and profiling to collect provenance without necessitating a version control system or any other external environment.
 
-Installing and using noWorkflow is simple and easy. Please check our installation and basic usage guidelines below. 
+### Team
+The main noWorkflow team is composed by researchers from Universidade Federal Fluminense (UFF) in Brazil and New York University (NYU), in the USA.
 
-## Team
+- João Felipe Pimentel (UFF) (main developer)
+- Juliana Freire (NYU)
+- Leonardo Murta (UFF)
+- Vanessa Braganholo (UFF)
+- Arthur Paiva (UFF)
 
-The noWorkflow team is composed by researchers from Universidade Federal Fluminense (UFF) in Brazil and New York University (NYU), in the USA.
+Collaborators
 
-* Leonardo Murta (UFF)    
-* Vanessa Braganholo (UFF)
-* Juliana Freire (NYU)
-* Fernando Chirigati (NYU)
-* David Koop (NYU)
+- David Koop (University of Massachusetts Dartmouth)
+- Fernando Chirigati (NYU)
+- Paolo Missier (Newcastle University)
+- Vynicius Pontes (UFF)
+- Henrique Linhares (UFF)
+- Eduardo Jandre (UFF)
+- Jessé Lima (Summer of Reproducibility)
+- Joshua Daniel Talahatu (Google Summer of Code)
 
-## Quick Installation
+### History
 
-To install noWorkflow, you should follow these basic instructions: 
+The project started in 2013, when Leonardo Murta and Vanessa Braganholo were visiting professors at New York University (NYU) with Juliana Freire. At that moment, David Koop and Fernando Chirigati also joined the project. They published the initial paper about noWorkflow in IPAW 2014. After going back to their home university, Universidade Federal Fluminense (UFF), Leonardo and Vanessa invited João Felipe Pimentel to join the project in 2014 for his PhD. João, Juliana, Leonardo and Vanessa integrated noWorkflow and IPython and published a paper about it in TaPP 2015. They also worked on provenance versioning and fine-grained provenance collection and published papers in IPAW 2016. During the same time, David, João, Leonardo and Vanessa worked with the YesWorkflow team on an integration between noWorkflow & YesWorkflow and published a demo in IPAW 2016. The research and development on noWorkflow continues and is currently under the responsibility of João Felipe, in the context of his PhD thesis.
 
-Precondition: Git (just to clone our repository) and Python
-```bash
-$ git clone git@github.com:gems-uff/noworkflow.git
-$ cd noworkflow/capture
-$ ./setup.py install
-```
+[![Contribution Timeline](https://github.com/gems-uff/noworkflow/blob/master/history/history.png)](https://github.com/gems-uff/noworkflow/blob/master/history/history.svg)
+### Publications
 
-This installs noWorkflow on your system. 
+* [MURTA, L. G. P.; BRAGANHOLO, V.; CHIRIGATI, F. S.; KOOP, D.; FREIRE, J.; noWorkflow: Capturing and Analyzing Provenance of Scripts. In: International Provenance and Annotation Workshop (IPAW), 2014, Cologne, Germany.](https://github.com/gems-uff/noworkflow/raw/master/docs/ipaw2014.pdf)
+* [PIMENTEL, J. F. N.; FREIRE, J.; MURTA, L. G. P.; BRAGANHOLO, V.; Collecting and Analyzing Provenance on Interactive Notebooks: when IPython meets noWorkflow. In: Theory and Practice of Provenance (TaPP), 2015, Edinburgh, Scotland.](https://github.com/gems-uff/noworkflow/raw/master/docs/tapp2015.pdf)
+* [PIMENTEL, J. F.; FREIRE, J.; BRAGANHOLO, V.; MURTA, L. G. P.; Tracking and Analyzing the Evolution of Provenance from Scripts. In: International Provenance and Annotation Workshop (IPAW), 2016, McLean, Virginia.](https://github.com/gems-uff/noworkflow/raw/master/docs/ipaw2016a.pdf)
+* [PIMENTEL, J. F.; FREIRE, J.; MURTA, L. G. P.; BRAGANHOLO, V.; Fine-grained Provenance Collection over Scripts Through Program Slicing. In: International Provenance and Annotation Workshop (IPAW), 2016, McLean, Virginia.](https://github.com/gems-uff/noworkflow/raw/master/docs/ipaw2016b.pdf)
+* [PIMENTEL, J. F.; DEY, S.; MCPHILLIPS, T.; BELHAJJAME, K.; KOOP, D.; MURTA, L. G. P.; BRAGANHOLO, V.; LUDÄSCHER B.; Yin & Yang: Demonstrating Complementary Provenance from noWorkflow & YesWorkflow. In: International Provenance and Annotation Workshop (IPAW), 2016, McLean, Virginia.](https://github.com/gems-uff/noworkflow/raw/master/docs/ipaw2016c.pdf)
+* [PIMENTEL, J. F.; MURTA, L. G. P.; BRAGANHOLO, V.; FREIRE, J.; noWorkflow: a Tool for Collecting, Analyzing, and Managing Provenance from Python Scripts. In: International Conference on Very Large Data Bases (VLDB), 2017, Munich, Germany.](https://github.com/gems-uff/noworkflow/raw/master/docs/vldb2017.pdf)
+* [OLIVEIRA, E.; Enabling Collaboration in Scientific Experiments. Masters Dissertation, Universidade Federal Fluminense, 2022.](/docs/Disserta__o___Eduardo_Jandre.pdf)
 
-## Basic Usage
-
-noWorkflow is transparent in the sense that it requires neither changes to the script, nor any laborious configuration. Run 
-```bash
-now --help
-```
-to learn the usage options.
-
-To run noWorkflow with a script called *simulation.py* with input data *data1.dat* and *data2.dat*, you should run  
-```bash
-now run -v simulation.py data1.dat data2.dat
-```
-The *-v* option turns the verbose mode on, so that noWorkflow gives you feedback on the steps taken by the tool. The output, in this case, is similar to what follows.
-
-```bash
-$ now run -v simulation.py data1.dat data2.dat
-[now] removing noWorkflow boilerplate
-[now] setting up local provenance store
-[now] collecting definition provenance
-[now]   registering user-defined functions
-[now] collecting deployment provenance
-[now]   registering environment attributes
-[now]   searching for module dependencies
-[now]   registering provenance from 703 modules
-[now] collecting execution provenance
-[now]   executing the script
-[now] the execution of trial 1 finished successfully
-```
-Each new run produces a different trial that will be stored with a sequential identification number in the relational database.
-
-Verifying the module dependencies is a time consuming step, and scientists can bypass this step by using the *-b* flag if they know that no library or source code has changed. The current trial then inherits the module dependencies of the previous one. 
-
-To list all trials, just run 
-
-```bash
-now list
-```
-Assuming we run the experiment again and then run \texttt{now list}, the output would be as follows.
-
-```bash
-$ now list
-[now] trials available in the provenance store:
-  Trial 1: simulation.py data1.dat data2.dat
-         with code hash aa49daae4ae8084af3602db436e895f08f14aba8
-         ran from 2014-03-04 13:10:34.595995 to 2014-03-04 13:11:33.793083
-  Trial 2: simulation.py data1.dat data2.dat
-         with code hash aa49daae4ae8084af3602db436e895f08f14aba8
-         ran from 2014-03-04 17:59:02.917920 to 2014-03-04 18:00:10.383637
-```
-
-To look at details of an specific trial, use 
-```bash
-now show
-```
-This command has several options, such as *-m* to show module dependencies; *-d* to show function definitions; *-e* to show the environment context; *-a* to show function activations; and *-f* to show file accesses. 
-
-Running 
-```bash
-now show -a 1
-```
-would show details of trial 1. Notice that the function name is preceded by the line number where the call was activated. 
-
-```bash
-$ now show -a 1 
-[now] trial information:
-  Id: 1
-  Inherited Id: None
-  Script: simulation.py
-  Code hash: aa49daae4ae8084af3602db436e895f08f14aba8
-  Start: 2014-03-04 13:10:34.595995
-  Finish: 2014-03-04 13:11:33.793083
-[now] this trial has the following function activation graph:
-  42: run_simulation (2014-03-04 13:11:30.969055 - 
-                                2014-03-04 13:11:32.978796)
-      Arguments: data_b = 'data2.dat', data_a = 'data1.dat'
-      Globals: wait = 2
-      Return value: [['0.0', '0.6'], ['1.0', '0.0'], ['1.0', '0.0'], 
-      ...
-```
-The remaining options of noWorkflow are *diff* and *export*. The *diff* option compares two trials, and the *export* option exports provenance data of a given trial to Prolog facts, so inference queries can be run over the database.  
-
-We have also a graph visualization implemented in Java, named noWorkflowVis, which connects to noWorkflow database and allows interactive analysis. 
-
-
+## Why use noworkflow?
+NoWorkflow identifies dependencies, parameters, and dataflows, helping to keep a detailed history of the script executions. Speed up the check of the results in different versions, clear the way to collaboration and reproducibility, and make it easier to understand and share experiments.
+## Who uses noworkflow?
+Research Scientists, data scientists and professionals that works with Python scripts and needs to keep track of processes and data.
+## Where does noworkflow apply?
+Scientific research, data analysis projects, and academic environments where reproducibility is essential, such as research labs and complex experiments, demand rigorous documentation processes.
+## When to use noworkflow?
+When you need to capture, analyze, and document data provenance in complex experiments and workflows. It meets the specific needs of PROV, Prolog, and dataflow users.
+## How to install?
+Follow the link to [Quick Install](https://github.com/gems-uff/noworkflow?tab=readme-ov-file#quick-installation)
+## How to use?
+In progress, updates soon.
