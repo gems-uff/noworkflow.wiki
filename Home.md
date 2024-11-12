@@ -97,8 +97,10 @@ Now close both the 1.1.1 trial and 1.1.1 information windows. Right-click on the
 
 Let's start with *export dataflow*.
 
-The window with principal usage functions to generate dataflow is shown. Note that the "visualization depth" default is zero, which captures all function calls that return fine-grained provenance. This representation offers visibility of system details, making it easier to track data dependencies, debug issues, and understand data transformations across different processing levels. 
+The window with principal usage functions to generate dataflow is shown. Note that the "visualization depth" default is zero, which captures all function calls that return fine-grained provenance. This representation offers visibility of system details, making it easier to track data dependencies, debug issues, and understand data transformations across different processing levels.
+ 
 ![exportdataflow1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow1.png) 
+
 With Scroll, you can dimension the dataflow to the window. 
 This is a dataflow graph that represents the processing flow of a program through different elements:
 
