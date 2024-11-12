@@ -57,7 +57,7 @@ Follow the link to [Quick Install](https://github.com/gems-uff/noworkflow?tab=re
 
 We invite you to join the following steps to provide a guide to the main noworkflow uses. Our tool comes with a demonstration project. To extract it, you should run:
 ```
-$ cd demo_1
+$ cd ~\noworkflow\capture\demo_1
 ```
 
 The demo script called *simulation.py* cames with input data *data1.dat* and *data2.dat*, you should run
@@ -79,7 +79,9 @@ $ now run -v simulation.py data1.dat data2.dat
 ```
 Each new run produces a different trial that will be stored with a universally unique identifier in the relational database.
 
-Notice that a *.noworkflow* folder has been created in the path "~/noworkflow/capture/demo_1" and captured the script, modules, and input data used. 
+Notice that a *.noworkflow* folder has been created in the path "demo_1" and captured the script, modules, and input data used. 
+
+### Visualization Tool
 
 noWorkflow provides a visualization tool that allows interactive analysis. The *vis* option with *-b* parameter exports dataflows, prolog, and prov. It also restores trials and files and allows the visualization of activation functions. Try run:
 ```
