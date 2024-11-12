@@ -91,7 +91,7 @@ The browser opens, and you can see a numbered circle at the top right of the win
 ![begin1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin1.png)
 Left-click the numbered circle to see the activation function and trial information. 
 ![begin2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin2.png)
-On the left, you can see the activation function and the command icons that allow changes. The principals are font size, activation function edge size, and download svg file. The right-side menu contains links to access the versions of the script, modules, and files used.
+On the left, you can see the activation function and the command icons that allow changes. The principals are font size, activation function edge size, and download .SVG file. The right-side menu contains links to access the versions of the script, modules, and files used.
 Now close both the "Trial 1.1.1" and "1.1.1 - Information" windows. Right-click on the numbered circle. You can see the available options. 
 ![begin3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin3.png)
 
