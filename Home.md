@@ -94,7 +94,37 @@ Left-click the numbered circle to see the activation function and trial informat
 On the left, you can see the activation function and the command icons that allow changes. The principals are font size, activation function edge size, and download svg file. The right-side menu contains links to access the versions of the script, modules, and files used.
 Now close both the 1.1.1 trial and 1.1.1 information windows. Right-click on the numbered circle. You can see the available options. 
 ![begin3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin3.png)
+
 Let's start with *export dataflow*.
 
+The window with principal usage functions to generate dataflow is shown. Note that the "visualization depth" default is zero, which captures all function calls that return fine-grained provenance. This representation offers visibility of system details, making it easier to track data dependencies, debug issues, and understand data transformations across different processing levels. 
+![exportdataflow1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow1.png) 
+With Scroll, you can dimension the dataflow to the window. 
+This is a dataflow graph that represents the processing flow of a program through different elements:
 
+1. Dark Blue Rectangles (Blue boxes):
+- Represent functions or processing modules;
+- These are the main processing nodes that execute specific operations.
+
+2. Light Blue Rectangles (Light blue boxes):
+- Represent variables, parameters, or intermediate data;
+- These are data that flow between different functions.
+
+3. White/Colorless Rectangles:
+- Represent input/output files;
+- These are external resources that the program reads or writes.
+
+4. Arrows/Edges:
+- Solid arrows: indicate direct data flow between components;
+- Dotted arrows: may indicate secondary dependencies or conditional flows;
+- The direction of the arrows shows how data moves from one component to another.
+
+We can export dataflow in .SVG or .DOT file.
+![exportdataflow2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow2.png) 
+This is a common type of visualization in program and system analysis, showing how data flows through different processing stages and the dependencies between various system components. However, The high level of detail can make the graph more complex, making it harder to grasp the system's overall purpose and main workflows. To change the dataflow to a coarse-grained you can change the depth as follows:
+
+Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered circle to choose the "export dataflow" option again. Let's set "visualization depth" to 2, where *0* represents infinity and *1* the less.
+![exportdataflow3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow3.png)
+
+Moving forward, let's try the *export prolog* function.
 Update in progress.
