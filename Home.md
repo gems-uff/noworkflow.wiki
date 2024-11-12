@@ -122,11 +122,15 @@ This is a dataflow graph that represents the processing flow of a program throug
 - The direction of the arrows shows how data moves from one component to another.
 
 We can export dataflow in .SVG or .DOT file.
-![exportdataflow2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow2.png) 
+
+![exportdataflow2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow2.png)
+ 
 This is a common type of visualization in program and system analysis, showing how data flows through different processing stages and the dependencies between various system components. However, The high level of detail can make the graph more complex, making it harder to grasp the system's overall purpose and main workflows. To change the dataflow to a coarse-grained you can change the depth as follows:
 
 Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered circle to choose the "export dataflow" option again. Let's set "visualization depth" to 2, where *0* represents infinity and *1* the less.
+
 ![exportdataflow3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow3.png)
 
 Moving forward, let's try the *export prolog* function.
+
 Update in progress.
