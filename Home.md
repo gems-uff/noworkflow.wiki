@@ -3,7 +3,7 @@ Copyright (c) 2016 Universidade Federal Fluminense (UFF).
 Copyright (c) 2016 Polytechnic Institute of New York University. 
 All rights reserved.
 
-![nwimg](https://github.com/gems-uff/noworkflow/blob/master/readme_images/wikipageimage.png)
+![nwimg](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/wikipageimage.png)
 [Dataflow Source](https://github.com/gems-uff/pypofacets)
 ## What is noworkflow?
  noWorkflow is a tool designed to automatically trace the provenance of a Python script without requiring changes to the original code, thereby providing users with the creation and analysis of a detailed history of how data was produced and transformed. This history ensures transparency and reliability in scientific experiments and data processes. Developed in Python, noWorkflow can capture the provenance of scripts using software engineering techniques such as abstract syntax tree (AST) analysis, reflection, and profiling to collect provenance without necessitating a version control system or any other external environment.
@@ -54,4 +54,45 @@ When you need to capture, analyze, and document data provenance in complex exper
 ## How to install?
 Follow the link to [Quick Install](https://github.com/gems-uff/noworkflow?tab=readme-ov-file#quick-installation)
 ## How to use?
-In progress, updates soon.
+
+We invite you to join the following steps to provide a guide to the main noworkflow uses. Our tool comes with a demonstration project. To extract it, you should run:
+```
+$ cd demo_1
+```
+
+The demo script called *simulation.py* cames with input data *data1.dat* and *data2.dat*, you should run
+```
+$ now run -v simulation.py data1.dat data2.dat
+```
+The *-v* option turns the verbose mode on, so that noWorkflow gives you feedback on the steps taken by the tool. The output, in this case, is similar to what follows.
+
+```
+$ now run -v simulation.py data1.dat data2.dat
+[now] removing noWorkflow boilerplate
+[now] setting up local provenance store
+[now] using content engine noworkflow.now.persistence.content.plain_engine.PlainEngine
+[now] collecting deployment provenance
+[now]   registering environment attributes
+[now] collection definition and execution provenance
+[now]   executing the script
+[now] the execution of trial 91f4fdc7-6c36-4c9d-a43a-341eaee9b7fb finished successfully
+```
+Each new run produces a different trial that will be stored with a universally unique identifier in the relational database.
+
+Notice that a *.noworkflow* folder has been created in the path "~/noworkflow/capture/demo_1" and captured the script, modules, and input data used. 
+
+noWorkflow provides a visualization tool that allows interactive analysis. The *vis* option with *-b* parameter exports dataflows, prolog, and prov. It also restores trials and files and allows the visualization of activation functions. Try run:
+```
+$ now vis -b
+```
+The browser opens, and you can see a numbered circle at the top right of the window. 
+![begin1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin1.png)
+Left-click the numbered circle to see the activation function and trial information. 
+![begin2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin2.png)
+On the left, you can see the activation function and the command icons that allow changes. The principals are font size, activation function edge size, and download svg file. The right-side menu contains links to access the versions of the script, modules, and files used.
+Now close both the 1.1.1 trial and 1.1.1 information windows. Right-click on the numbered circle. You can see the available options. 
+![begin3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin3.png)
+Let's start with *export dataflow*.
+
+
+Update in progress.
