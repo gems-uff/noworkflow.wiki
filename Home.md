@@ -27,6 +27,7 @@ Collaborators
 - Eduardo Jandre (UFF)
 - Jessé Lima (Summer of Reproducibility)
 - Joshua Daniel Talahatu (Google Summer of Code)
+- Ana Carvalho (UFF)
 
 ### History
 
@@ -104,19 +105,19 @@ The window with principal usage functions to generate dataflow is shown. Note th
 With Scroll, you can dimension the dataflow to the window. 
 This is a dataflow graph that represents the processing flow of a program through different elements:
 
-1. Dark Blue Rectangles (Blue boxes):
+1 --> Dark Blue Rectangles (Blue boxes):
 - Represent functions or processing modules;
 - These are the main processing nodes that execute specific operations.
 
-2. Light Blue Rectangles (Light blue boxes):
+2 --> Light Blue Rectangles (Light blue boxes):
 - Represent variables, parameters, or intermediate data;
 - These are data that flow between different functions.
 
-3. White/Colorless Rectangles:
+3 --> White/Colorless Rectangles:
 - Represent input/output files;
 - These are external resources that the program reads or writes.
 
-4. Arrows/Edges:
+4 --> Arrows/Edges:
 - Solid arrows: indicate direct data flow between components;
 - Dotted arrows: may indicate secondary dependencies or conditional flows;
 - The direction of the arrows shows how data moves from one component to another.
@@ -132,5 +133,24 @@ Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered c
 ![exportdataflow3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow3.png)
 
 Moving forward, let's try the *export prolog* function.
+
+Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered circle to choose the "export prolog" option.
+![exportprolog1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog1.png)
+Than "Generate prolog":
+![exportprolog2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog2.png)
+The contents of the prolog are displayed on the left. 
+1 --> You can drag the highlighted point to scale the window to the prolog content display.
+2 --> You can write the desired query.
+3 --> The ways of querying are available under “FACT DEFINITION”. You can search by scrolling.
+![exportprolog3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog3.png)
+Let's suppose that we trace the files accessed during execution to ensure data integrity and check that changes to the files have been made properly needed, we can run the following query than click:
+```
+access(TrialId, Id, Name, Mode, ContentHashBefore, ContentHashAfter, Checkpoint, ActivationId)
+```
+The answer shows that the *Id* of the access is *f12*, which could be a unique identifier for the type or context of the access made. The file was accessed in *w+b* mode, which indicates that the file was opened for reading and writing in binary format. The values of *ContentHashBefore* and *ContentHashAfter* are equal: *bee9e9be97f712a78c828de259f8c772a081e09f*. This suggests there was no change to the contents of the *output.png* file during the access. Even though it was a read-and-write access, the contents of the file remained the same before and after the operation. The *Checkpoint* is *31.613632399999997* which can be useful for correlating the access with other operations or identifying where in the process the access took place. The *ActivationId* is *8448*, which can be used to associate this access with a specific activation of code or function during the execution of the process.
+
+![exportprolog4](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog4.png)
+
+Now, we can move on to testing the *export prov* function:
 
 Update in progress.
