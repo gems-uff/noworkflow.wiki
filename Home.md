@@ -104,19 +104,24 @@ The window with principal usage functions to generate dataflow is shown. Note th
  
 With Scroll, you can dimension the dataflow to the window. 
 This is a dataflow graph that represents the processing flow of a program through different elements:
+
 1 --> Dark Blue Rectangles (Blue boxes):
 - Represent functions or processing modules;
 - These are the main processing nodes that execute specific operations.
+
 2 --> Light Blue Rectangles (Light blue boxes):
 - Represent variables, parameters, or intermediate data;
 - These are data that flow between different functions.
+
 3 --> White/Colorless Rectangles:
 - Represent input/output files;
 - These are external resources that the program reads or writes.
+
 4 --> Arrows/Edges:
 - Solid arrows: indicate direct data flow between components;
 - Dotted arrows: may indicate secondary dependencies or conditional flows;
 - The direction of the arrows shows how data moves from one component to another.
+
 We can export dataflow in .SVG or .DOT file.
 ![exportdataflow2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow2.png)
 This is a common type of visualization in program and system analysis, showing how data flows through different processing stages and the dependencies between various system components. However, The high level of detail can make the graph more complex, making it harder to grasp the system's overall purpose and main workflows. To change the dataflow to a coarse-grained you can change the depth as follows:
@@ -131,8 +136,11 @@ Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered c
 Than "Generate prolog":
 ![exportprolog2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog2.png)
 The contents of the prolog are displayed on the left. 
+
 1 --> You can drag the highlighted point to scale the window to the prolog content display.
+
 2 --> You can write the desired query.
+
 3 --> The ways of querying are available under “FACT DEFINITION”. You can search by scrolling.
 ![exportprolog3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog3.png)
 Let's suppose that we trace the files accessed during execution to ensure data integrity and check that changes to the files have been made properly needed, we can run the following query than click "Execute Query":
