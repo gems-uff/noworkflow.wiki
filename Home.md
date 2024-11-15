@@ -136,13 +136,20 @@ Moving forward, let's try the *export prolog* function.
 
 Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered circle to choose the "export prolog" option.
 ![exportprolog1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog1.png)
+
 Than "Generate prolog":
 ![exportprolog2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog2.png)
+
 The contents of the prolog are displayed on the left. 
+
 1 --> You can drag the highlighted point to scale the window to the prolog content display.
+
 2 --> You can write the desired query.
+
 3 --> The ways of querying are available under “FACT DEFINITION”. You can search by scrolling.
+
 ![exportprolog3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog3.png)
+
 Let's suppose that we trace the files accessed during execution to ensure data integrity and check that changes to the files have been made properly needed, we can run the following query than click:
 ```
 access(TrialId, Id, Name, Mode, ContentHashBefore, ContentHashAfter, Checkpoint, ActivationId)
