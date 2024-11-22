@@ -96,7 +96,9 @@ On the left, you can see the activation function and the command icons that allo
 Now close both the "Trial 1.1.1" and "1.1.1 - Information" windows. Right-click on the numbered circle. You can see the available options. 
 ![begin3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/begin3.png)
 
-Let's start with *export dataflow*.
+Let's start with:
+
+#### **Export Dataflow**
 
 The window with principal usage functions to generate dataflow is shown. Note that the "visualization depth" default is zero, which captures all function calls that return fine-grained provenance. This representation offers visibility of system details, making it easier to track data dependencies, debug issues, and understand data transformations across different processing levels. 
 
@@ -129,7 +131,9 @@ This is a common type of visualization in program and system analysis, showing h
 Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered circle to choose the "export dataflow" option again. Let's set "visualization depth" to 2, where *0* represents infinity and *1* the less.
 ![exportdataflow3](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportdataflow3.png)
 
-Moving forward, let's try the *export prolog* function.
+Moving forward, let's try the function:
+
+#### **Export Prolog**
 
 Close the "Dataflow trial 1.1.1" window. Right-click the mouse at the numbered circle to choose the "export prolog" option.
 ![exportprolog1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog1.png)
@@ -150,6 +154,21 @@ access(TrialId, Id, Name, Mode, ContentHashBefore, ContentHashAfter, Checkpoint,
 The answer shows that the *Id* of the access is *f12*, which could be a unique identifier for the type or context of the access made. The file was accessed in *w+b* mode, which indicates that the file was opened for reading and writing in binary format. The values of *ContentHashBefore* and *ContentHashAfter* are equal: *bee9e9be97f712a78c828de259f8c772a081e09f*. This suggests there was no change to the contents of the *output.png* file during the access. Even though it was a read-and-write access, the contents of the file remained the same before and after the operation. The *Checkpoint* is *31.613632399999997* which can be useful for correlating the access with other operations or identifying where in the process the access took place. The *ActivationId* is *8448*, which can be used to associate this access with a specific activation of code or function during the execution of the process.
 ![exportprolog4](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprolog4.png)
 
-Now, we can move on to testing the *export prov* function:
+Now, we can move on to testing the option:
+
+#### **Export Prov**
+Close the "Prolog trial 1.1.1" window. Right-click the mouse at the numbered circle to choose the "export prov" option.
+
+![exportprov1](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprov1.png)
+
+*prov* is an ontology used to represent semantics and relationships between elements, especially in the context of workflows.
+
+![exportprov2](https://github.com/gems-uff/noworkflow/blob/master/wiki_images/exportprov2.png)
+
+Describes how entities (data, files), activities (function executions, operations), and agents (users or systems) interact throughout an experiment or script execution.
+
+Let's go on with:
+
+#### **restore file**
 
 Update in progress.
