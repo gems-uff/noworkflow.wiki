@@ -1,0 +1,1 @@
+- Stanford work - A Universal Identifier for Computational Results ([link](http://www.sciencedirect.com/science/article/pii/S1877050911001256))
