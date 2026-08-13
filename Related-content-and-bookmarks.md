@@ -29,3 +29,8 @@
 
 #### Dynamic Slicing of python programs ([broken link](https://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6899220&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6899220))
 - A small discussion about this can be found at issue [#38](https://github.com/gems-uff/noworkflow/issues/38). 
+
+#### Python Omniscient Debugger
+- Python Omniscient Debugger: https://github.com/rodsenra/pode
+- hangout in portuguese explaining the code: https://www.youtube.com/watch?v=MxzZXBI5T1s
+- Project has no updates since 2013, but maybe some ideas can still be used in noWorkflow (issue [#39](https://github.com/gems-uff/noworkflow/issues/39))
