@@ -21,9 +21,11 @@
 
 #### Wanted: An Entry-Level Provenance Library ([broken link](https://software-carpentry.org/blog/2012/10/wanted-an-entry-level-provenance-library.html))
 
-#### Python Prov
-- A suites of Python modules for encoding, tracking, and storing provenance assertions ([link](https://github.com/trungdong/prov))
+#### Python Prov - A suites of Python modules for encoding, tracking, and storing provenance assertions ([link](https://github.com/trungdong/prov))
 
 #### Sample pipelines in Python: Rosalind ([link](http://rosalind.info/problems/locations/))
 
 #### Bridging workflow and data provenance using strong links - Juliana Freire ([link](http://dl.acm.org/citation.cfm?id=1876071))
+
+#### Dynamic Slicing of python programs ([broken link](https://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6899220&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6899220))
+- A small discussion about this can be found at issue [#38](https://github.com/gems-uff/noworkflow/issues/38). 
