@@ -34,3 +34,5 @@
 - Python Omniscient Debugger: https://github.com/rodsenra/pode
 - hangout in portuguese explaining the code: https://www.youtube.com/watch?v=MxzZXBI5T1s
 - Project has no updates since 2013, but maybe some ideas can still be used in noWorkflow (issue [#39](https://github.com/gems-uff/noworkflow/issues/39))
+
+#### [Provenance and data differencing for workflow reproducibility analysis](https://bibbase.org/network/publication/missier-woodman-hiden-watson-provenanceanddatadifferencingforworkflowreproducibilityanalysis-2013)
