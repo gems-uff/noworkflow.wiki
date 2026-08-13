@@ -28,7 +28,7 @@
 #### Bridging workflow and data provenance using strong links - Juliana Freire ([link](http://dl.acm.org/citation.cfm?id=1876071))
 
 #### Dynamic Slicing of python programs ([broken link](https://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6899220&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6899220))
-- A small discussion about this can be found at issue [#38](https://github.com/gems-uff/noworkflow/issues/38). 
+- A small discussion about this can be found at [#38](https://github.com/gems-uff/noworkflow/issues/38). 
 
 #### Python Omniscient Debugger
 - Python Omniscient Debugger: https://github.com/rodsenra/pode
