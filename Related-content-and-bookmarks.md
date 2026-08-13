@@ -10,3 +10,7 @@
 #### ReStore: Reusing Results of MapReduce Jobs
 - Proceedings of the VLDB Endowment (PVLDB), volume 5, number 6, pages 586-597, February 2012 ([broken link](https://cs.uwaterloo.ca/~ashraf/pubs/pvldb12restore.pdf))
 - SIGMOD DEMO ([broken link](https://cs.uwaterloo.ca/~ashraf/pubs/sigmod12restoredemo.pdf))
+
+#### A Python Library for Provenance Recording and Querying ([link](http://link.springer.com/chapter/10.1007%2F978-3-540-89965-5_24))
+
+#### Data Provenance with GitPython ([link](http://penandpants.com/2013/04/25/data-provenance-with-gitpython/))
