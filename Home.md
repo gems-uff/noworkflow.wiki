@@ -58,8 +58,10 @@ Follow the link to [Quick Install](https://github.com/gems-uff/noworkflow?tab=re
 
 We invite you to join the following steps to provide a guide to the main noworkflow uses. Our tool comes with a demonstration project. To extract it, you should run:
 ```
-$ cd ~\noworkflow\capture\demo_1
+$ now demo 1
+$ cd demo_1
 ```
+`now demo 1` copies the demo into a directory named `demo_1` and records its first trials there. In a notebook (Jupyter, Google Colab), run the first line as `!now demo 1` and change directory with the magic `%cd demo_1`: a `!cd` line runs in a subshell that exits right away, so it does not change the notebook's directory.
 
 The demo script called *simulation.py* cames with input data *data1.dat* and *data2.dat*, you should run
 ```
